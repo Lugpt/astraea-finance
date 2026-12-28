@@ -1,0 +1,15 @@
+.local/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+# 仓库随源码附带构建好的 dist/（不装 Node 也能直接运行），故不忽略 dist/
+.DS_Store
+*.log
+*.dump
+.env
+accounts.json
+settings.json
+backups/
